@@ -8,31 +8,31 @@ List of S&amp;P 500 historical constituents from 1996/01/02 to present. CSV form
 **'sp_500_historical_components.csv'**  contains historical S&P 500 index membership from 1996 til present. Output from **'sp500.py'**
 
 ## Latest Changes
-S&P500 Constituents Auto Renew at **2026-12-30 19:10:24**
+S&P500 Constituents Auto Renew at **2026-12-31 05:30:18**
 
 | date       | added_tickers                   | removed_tickers               |
 |:-----------|:--------------------------------|:------------------------------|
-| 2026-12-23 | ['ROIV', 'LNG']                 | ['ARE', 'MOS']                |
+| 2026-12-23 | ['LNG', 'ROIV']                 | ['MOS', 'ARE']                |
 | 2026-12-07 | ['RKT', 'SN']                   | ['TECH', 'AES']               |
 | 2026-11-05 | ['OKTA']                        | ['KVUE']                      |
-| 2026-10-08 | ['TWLO', 'VYLR', 'SKYD']        | ['CTVA', 'PSKY', 'WBD']       |
-| 2026-09-21 | ['P', 'ILMN', 'BE']             | ['BLDR', 'TAP', 'TTD']        |
+| 2026-10-08 | ['SKYD', 'VYLR', 'TWLO']        | ['CTVA', 'PSKY', 'WBD']       |
+| 2026-09-21 | ['P', 'BE', 'ILMN']             | ['TTD', 'BLDR', 'TAP']        |
 | 2026-08-18 | ['RDDT', 'VMRK']                | ['EQR', 'AVB']                |
 | 2026-08-06 | ['FERG']                        | ['EA']                        |
 | 2026-06-30 | ['HONA']                        | ['CAG']                       |
 | 2026-06-25 | ['ECHO']                        | ['SATS']                      |
-| 2026-06-20 | ['MRVL', 'FLEX']                | ['CPB', 'POOL']               |
+| 2026-06-20 | ['FLEX', 'MRVL']                | ['POOL', 'CPB']               |
 | 2026-06-04 | ['FDXF']                        | ['EPAM']                      |
 | 2026-05-22 | ['BNY']                         | ['BK']                        |
 | 2026-05-07 | ['VEEV']                        | ['CTRA']                      |
 | 2026-04-09 | ['CASY']                        | ['HOLX']                      |
-| 2026-03-25 | ['LITE', 'COHR', 'SATS', 'VRT'] | ['PAYC', 'MOH', 'MTCH', 'LW'] |
+| 2026-03-25 | ['LITE', 'VRT', 'SATS', 'COHR'] | ['PAYC', 'LW', 'MOH', 'MTCH'] |
 | 2026-02-08 | ['CIEN']                        | nan                           |
 | 2026-02-05 | nan                             | ['DAY']                       |
 | 2026-01-15 | ['MRSH']                        | ['MMC']                       |
 | 2026-01-02 | ['CVNA', 'CRH']                 | ['SOLS']                      |
 | 2026-01-01 | ['FIX']                         | nan                           |
-| 2025-12-24 | nan                             | ['LKQ', 'MHK']                |
+| 2025-12-24 | nan                             | ['MHK', 'LKQ']                |
 | 2025-12-13 | ['ARES']                        | nan                           |
 | 2025-12-12 | nan                             | ['K']                         |
 | 2025-12-02 | ['SNDK']                        | nan                           |
@@ -40,9 +40,9 @@ S&P500 Constituents Auto Renew at **2026-12-30 19:10:24**
 | 2025-11-13 | ['FISV']                        | ['FI']                        |
 | 2025-11-06 | ['Q']                           | ['EMN']                       |
 | 2025-10-31 | ['SOLS']                        | ['KMX']                       |
-| 2025-09-23 | ['EME', 'APP', 'HOOD']          | ['CZR', 'MKTX', 'ENPH']       |
-| 2025-09-09 | ['CZR', 'MKTX', 'ENPH']         | ['EME', 'APP', 'HOOD']        |
-| 2025-09-06 | ['EME', 'APP', 'HOOD']          | ['CZR', 'MKTX', 'ENPH']       |
+| 2025-09-23 | ['EME', 'HOOD', 'APP']          | ['CZR', 'ENPH', 'MKTX']       |
+| 2025-09-09 | ['CZR', 'ENPH', 'MKTX']         | ['EME', 'HOOD', 'APP']        |
+| 2025-09-06 | ['EME', 'HOOD', 'APP']          | ['CZR', 'ENPH', 'MKTX']       |
 | 2025-08-30 | nan                             | ['WBA']                       |
 | 2025-08-27 | ['IBKR']                        | nan                           |
 | 2025-08-12 | ['PSKY']                        | nan                           |
@@ -55,8 +55,8 @@ S&P500 Constituents Auto Renew at **2026-12-30 19:10:24**
 | 2025-05-17 | ['COIN']                        | ['DFS']                       |
 | 2025-05-14 | nan                             | ['COIN']                      |
 | 2025-05-13 | ['COIN']                        | nan                           |
-| 2025-03-25 | ['EXE', 'WSM', 'TKO', 'DASH']   | ['TFX', 'CE', 'BWA', 'FMC']   |
-| 2024-12-26 | ['WDAY', 'APO']                 | ['AMTM', 'QRVO']              |
+| 2025-03-25 | ['TKO', 'EXE', 'DASH', 'WSM']   | ['FMC', 'BWA', 'CE', 'TFX']   |
+| 2024-12-26 | ['APO', 'WDAY']                 | ['AMTM', 'QRVO']              |
 | 2024-12-24 | ['LII']                         | nan                           |
 | 2024-12-19 | nan                             | ['CTLT']                      |
 | 2024-11-26 | ['TPL']                         | nan                           |
